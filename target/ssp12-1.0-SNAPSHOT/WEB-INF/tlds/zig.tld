@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taglib xmlns="https://jakarta.ee/xml/ns/jakartaee"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-jsptaglibrary_3_0.xsd"
+        version="3.0">
+
+    <tlib-version>1.0</tlib-version>
+    <short-name>zig</short-name>
+    <uri>/WEB-INF/tlds/zig</uri>
+    <display-name>ISPCustomTags</display-name>
+    <description>Custom JSP tags for SSP12 project</description>
+
+    <!-- Тег для отображения кнопок Вход и Регистрация -->
+    <tag>
+        <name>submit</name>
+        <tag-class>com.example.tags.SubmitTagHandler</tag-class>
+        <body-content>empty</body-content>
+        <description>Display Login and Register buttons</description>
+        <attribute>
+            <name>loginAction</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>URL for login action</description>
+        </attribute>
+        <attribute>
+            <name>registerAction</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>URL for register action</description>
+        </attribute>
+        <attribute>
+            <name>loginText</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>Login button text</description>
+        </attribute>
+        <attribute>
+            <name>registerText</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>Register button text</description>
+        </attribute>
+    </tag>
+
+    <!-- Тег для вывода таблицы базы данных -->
+    <tag>
+        <name>printTable</name>
+        <tag-class>com.example.tags.PrintTableTagHandler</tag-class>
+        <body-content>empty</body-content>
+        <description>Display database table in formatted HTML table</description>
+        <attribute>
+            <name>tableName</name>
+            <required>true</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>Name of the database table</description>
+        </attribute>
+        <attribute>
+            <name>dataSource</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>JNDI data source name</description>
+        </attribute>
+        <attribute>
+            <name>maxRows</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>Maximum number of rows to display</description>
+        </attribute>
+        <attribute>
+            <name>cssClass</name>
+            <required>false</required>
+            <rtexprvalue>true</rtexprvalue>
+            <description>CSS class for the table</description>
+        </attribute>
+    </tag>
+</taglib>

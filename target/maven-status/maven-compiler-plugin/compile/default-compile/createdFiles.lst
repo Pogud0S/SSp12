@@ -1,0 +1,5 @@
+com\example\tags\SubmitTagHandler.class
+com\example\ssp12\JakartaRestConfiguration.class
+com\example\tags\PrintTableTagHandler.class
+com\example\MyServ.class
+com\example\ssp12\resources\JakartaEE11Resource.class
